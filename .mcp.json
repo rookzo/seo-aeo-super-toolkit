@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "rookzo-gsc": {
+      "type": "http",
+      "url": "https://mcp.rookzo.com/claude/mcp"
+    }
+  }
+}
